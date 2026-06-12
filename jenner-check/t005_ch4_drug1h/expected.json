@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-06-12T12:40:42.164497+00:00",
+  "_captured_run_id": "r_019ebbd8848c72f38c6d656f639f18fd",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote cert.drug1h (4 rows, 4 columns).",
+    "NOTE: PROC PRINT completed: 4 observations printed, 4 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

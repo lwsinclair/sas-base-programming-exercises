@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_ch3_contents_all",
+  "source_file": "Chapter 3.sas",
+  "source_blob_sha": "8fe12dfe3c33462d664aed33bb653765a893620e",
+  "source_commit": "95b06c916bfefa67e9d1de3ae31d56b645053682",
+  "tier": "real_data",
+  "notes": "Chapter 3 p27 (PROC PRINT cert.admit) + p29 (PROC CONTENTS cert._all_ nods). cert.admit mocked from the practice-data generator (cre8permdata.sas CERT.ADMIT). Scripts kept verbatim from Chapter 3.sas."
+}

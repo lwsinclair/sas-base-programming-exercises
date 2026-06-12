@@ -1,0 +1,8 @@
+
+  Obs   TESTDATE         NAME  SEX  CHOLESTEROL
+-----  ---------  -----------  ---  -----------
+    1  09AUG2000  Johnson, R   F            200
+    2  01AUG2000  LaMance, K   M            250
+    3  22MAY2000  Nunnelly, A  F            210
+    4  22MAY2000  Cameron, L   M            198
+

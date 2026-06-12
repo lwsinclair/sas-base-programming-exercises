@@ -1,0 +1,14 @@
+
+  Obs    ID          NAME  SEX  AGE      DATE  HEIGHT  WEIGHT  ACTLEVEL     FEE
+-----  ----  ------------  ---  ---  --------  ------  ------  --------  ------
+    1  2575  Quigley, M    F     40  06/06/10      69     163  HIGH      124.80
+    2  2589  Wilcox, E     F     41  06/17/10      67     141  HIGH      149.75
+    3  2523  Johnson, R    F     43  06/17/10      63     137  MOD       149.75
+    4  2584  Takahashi, Y  F     43  06/18/10      65     123  MOD       124.80
+    5  2571  Nunnelly, A   F     44  06/19/10      66     140  HIGH      149.75
+    6  2578  Cameron, L    M     47  06/20/10      72     173  MOD       124.80
+    7  2568  Eberhardt, S  F     49  06/21/10      64     172  LOW       124.80
+    8  2539  LaMance, K    M     51  06/22/10      71     158  LOW       124.80
+    9  2595  Warren, C     M     54  06/15/10      71     183  MOD       149.75
+   10  2579  Underwood, K  M     60  06/11/10      71     191  LOW       149.75
+

@@ -1,0 +1,7 @@
+                                                   Male older than 50                                                   
+
+  Obs    ID          NAME  SEX  AGE  DATE  HEIGHT  WEIGHT  ACTLEVEL      FEE
+    1  2539  LaMance, K    M     51     4      71     158  LOW        124.80
+    2  2579  Underwood, K  M     60    22      71     191  LOW        149.75
+    3  2595  Warren, C     M     54     7      71     183  MOD        149.75
+

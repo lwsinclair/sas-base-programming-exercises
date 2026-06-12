@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_ch2_junefee",
+  "source_file": "Chapter 2.sas",
+  "source_blob_sha": "4764cc05a05d96ee231279312d3368cdb70f259f",
+  "source_commit": "95b06c916bfefa67e9d1de3ae31d56b645053682",
+  "tier": "real_data",
+  "notes": "Chapter 2 p7: DATA step + WHERE (age>39) + PROC PRINT. cert.admitjune mocked from the certification practice-data generator (cre8permdata.sas CERT.ADMITJUNE), exact column shape/values. Script kept verbatim from Chapter 2.sas."
+}
